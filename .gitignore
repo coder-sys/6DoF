@@ -1,0 +1,19 @@
+# Arduino build output
+build/
+*.hex
+*.elf
+*.eep
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Python host-controller artifacts, if added later
+__pycache__/
+*.py[cod]
+.venv/
+venv/
